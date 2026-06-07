@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio – Mai Đức Cường | CNTT</title>
+  <meta name="description" content="Portfolio cá nhân của Mai Đức Cường – Sinh viên Công nghệ thông tin. Giới thiệu bản thân, dự án học tập và tổng kết hành trình kỹ năng số." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ─── NAVIGATION ─── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <span class="nav-logo">MDC</span>
+      <span class="nav-name">Mai Đức Cường</span>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#intro"    class="nav-link active" data-page="intro">Giới thiệu</a></li>
+      <li><a href="#projects" class="nav-link"        data-page="projects">Dự án</a></li>
+      <li><a href="#summary"  class="nav-link"        data-page="summary">Tổng kết</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       PAGE 1 – GIỚI THIỆU
+  ═══════════════════════════════════════════ -->
+  <section id="intro" class="page active">
+
+    <!-- Hero -->
+    <div class="hero">
+      <div class="hero-bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+      <div class="hero-content">
+        <div class="avatar-wrap">
+          <div class="avatar-ring"></div>
+          <img src="avatar.png" alt="Ảnh đại diện Mai Đức Cường" class="avatar-img" />
+          <div class="avatar-badge">
+            <span>🎓</span>
+          </div>
+        </div>
+        <div class="hero-text">
+          <p class="hero-greeting">Xin chào, tôi là</p>
+          <h1 class="hero-name">Mai Đức Cường</h1>
+          <div class="hero-tags">
+            <span class="tag tag-blue">💻 Công nghệ thông tin</span>
+            <span class="tag tag-green">🏸 Cầu lông</span>
+            <span class="tag tag-purple">🚀 Kỹ năng số</span>
+          </div>
+          <p class="hero-intro">
+            Sinh viên ngành Công nghệ thông tin với niềm đam mê khám phá thế giới kỹ thuật số.
+            Trang Portfolio này là minh chứng cho hành trình học hỏi và phát triển kỹ năng của tôi.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" id="btn-to-projects">Xem Dự án</a>
+            <a href="#summary"  class="btn btn-outline"  id="btn-to-summary">Tổng kết</a>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <span>Cuộn để khám phá</span>
+        <div class="scroll-dot"></div>
+      </div>
+    </div>
+
+    <!-- About cards -->
+    <div class="section-container">
+      <h2 class="section-title">Thông tin cá nhân</h2>
+      <div class="info-grid">
+        <div class="info-card" style="--accent:#6366f1">
+          <div class="info-icon">👤</div>
+          <h3>Họ & Tên</h3>
+          <p>Mai Đức Cường</p>
+        </div>
+        <div class="info-card" style="--accent:#06b6d4">
+          <div class="info-icon">🎓</div>
+          <h3>Ngành học</h3>
+          <p>Công nghệ thông tin</p>
+        </div>
+        <div class="info-card" style="--accent:#10b981">
+          <div class="info-icon">🏸</div>
+          <h3>Sở thích</h3>
+          <p>Cầu lông &amp; Công nghệ</p>
+        </div>
+        <div class="info-card" style="--accent:#f59e0b">
+          <div class="info-icon">📍</div>
+          <h3>Trạng thái</h3>
+          <p>Đang học tập &amp; Phát triển</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Goals -->
+    <div class="section-container alt-bg">
+      <h2 class="section-title">🎯 Mục tiêu của tôi</h2>
+      <div class="goals-layout">
+        <div class="goal-block">
+          <div class="goal-icon">📚</div>
+          <h3>Mục tiêu học tập</h3>
+          <ul class="goal-list">
+            <li>Nắm vững kiến thức nền tảng về Công nghệ thông tin, lập trình và hệ thống máy tính.</li>
+            <li>Phát triển tư duy giải quyết vấn đề và kỹ năng lập trình thực tiễn.</li>
+            <li>Ứng dụng Trí tuệ nhân tạo và các công cụ số vào học tập và cuộc sống.</li>
+            <li>Đạt kết quả học tập xuất sắc và hoàn thành chương trình đại học đúng hạn.</li>
+          </ul>
+        </div>
+        <div class="goal-block">
+          <div class="goal-icon">🚀</div>
+          <h3>Định hướng phát triển</h3>
+          <ul class="goal-list">
+            <li>Trở thành chuyên gia trong lĩnh vực Phát triển phần mềm hoặc Khoa học dữ liệu.</li>
+            <li>Xây dựng các dự án cá nhân có giá trị thực tế cho cộng đồng.</li>
+            <li>Liên tục cập nhật xu hướng công nghệ mới, đặc biệt là AI và Cloud Computing.</li>
+            <li>Phát triển kỹ năng mềm: làm việc nhóm, giao tiếp, tư duy phản biện.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Portfolio purpose -->
+    <div class="section-container">
+      <h2 class="section-title">🌟 Mục tiêu của Portfolio</h2>
+      <div class="portfolio-purposes">
+        <div class="purpose-card">
+          <div class="purpose-num">01</div>
+          <div class="purpose-content">
+            <h3>Thể hiện kỹ năng số</h3>
+            <p>Minh chứng cụ thể cho các kỹ năng số đã được học và thực hành trong suốt học kỳ, từ khai thác thông tin đến sáng tạo nội dung.</p>
+          </div>
+        </div>
+        <div class="purpose-card">
+          <div class="purpose-num">02</div>
+          <div class="purpose-content">
+            <h3>Lưu trữ sản phẩm cá nhân</h3>
+            <p>Tập hợp và bảo quản các bài tập, sản phẩm học tập để dễ dàng truy cập, chia sẻ với giảng viên, bạn bè và nhà tuyển dụng trong tương lai.</p>
+          </div>
+        </div>
+        <div class="purpose-card">
+          <div class="purpose-num">03</div>
+          <div class="purpose-content">
+            <h3>Theo dõi hành trình học tập</h3>
+            <p>Ghi lại quá trình phát triển bản thân, từ những bước đầu tiên đến khi thành thạo, tạo động lực tiếp tục học hỏi và cải thiện.</p>
+          </div>
+        </div>
+        <div class="purpose-card">
+          <div class="purpose-num">04</div>
+          <div class="purpose-content">
+            <h3>Xây dựng thương hiệu cá nhân</h3>
+            <p>Tạo dựng hình ảnh chuyên nghiệp trong thế giới số, thể hiện sự nghiêm túc và cam kết trong học tập và phát triển nghề nghiệp.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       PAGE 2 – DỰ ÁN
+  ═══════════════════════════════════════════ -->
+  <section id="projects" class="page">
+
+    <div class="page-hero projects-hero">
+      <div class="page-hero-content">
+        <h1>📁 Dự án &amp; Bài tập</h1>
+        <p>Tổng hợp 6 bài tập thực hành trong học phần Kỹ năng số</p>
+      </div>
+    </div>
+
+    <div class="section-container">
+      <div class="projects-grid">
+
+        <!-- Bài 1 -->
+        <article class="project-card" id="project-1">
+          <div class="project-header" style="--color:#6366f1">
+            <div class="project-num">01</div>
+            <div class="project-icon">🖥️</div>
+          </div>
+          <div class="project-body">
+            <h2>Máy tính và các thiết bị ngoại vi</h2>
+            <div class="project-label">Bài tập 1</div>
+
+            <div class="project-section">
+              <h4>🎯 Mục tiêu</h4>
+              <p>Nhận biết và phân loại các thành phần cơ bản của máy tính (CPU, RAM, ổ cứng, bo mạch chủ…) và các thiết bị ngoại vi phổ biến (bàn phím, chuột, máy in, máy chiếu…). Hiểu vai trò và chức năng của từng thiết bị trong hệ thống.</p>
+            </div>
+
+            <div class="project-section">
+              <h4>📋 Tóm tắt thực hiện</h4>
+              <p>Nghiên cứu tài liệu, thao tác thực hành với tệp tin và thư mục trên hệ điều hành Windows. Thực hiện các thao tác cơ bản: tạo, sao chép, di chuyển, đổi tên và xóa tệp/thư mục. Tổng hợp kiến thức và trình bày báo cáo đầy đủ.</p>
+            </div>
+
+            <div class="project-tags">
+              <span class="ptag">Phần cứng</span>
+              <span class="ptag">Windows</span>
+              <span class="ptag">Quản lý tệp tin</span>
+            </div>
+
+            <a href="Bài tập 1_ Thao tác cơ bản với tệp tin và thư mục.docx.pdf"
+               target="_blank" class="project-btn" id="btn-project-1">
+              📄 Xem sản phẩm (PDF)
+            </a>
+          </div>
+        </article>
+
+        <!-- Bài 2 -->
+        <article class="project-card" id="project-2">
+          <div class="project-header" style="--color:#06b6d4">
+            <div class="project-num">02</div>
+            <div class="project-icon">🔍</div>
+          </div>
+          <div class="project-body">
+            <h2>Khai thác dữ liệu và thông tin</h2>
+            <div class="project-label">Bài tập 2</div>
+
+            <div class="project-section">
+              <h4>🎯 Mục tiêu</h4>
+              <p>Phát triển kỹ năng tìm kiếm và đánh giá thông tin học thuật một cách hiệu quả. Biết cách sử dụng các công cụ tìm kiếm nâng cao, cơ sở dữ liệu học thuật và đánh giá độ tin cậy của nguồn thông tin.</p>
+            </div>
+
+            <div class="project-section">
+              <h4>📋 Tóm tắt thực hiện</h4>
+              <p>Thực hành tìm kiếm thông tin trên Google Scholar, các cơ sở dữ liệu học thuật. Áp dụng các tiêu chí đánh giá thông tin (CRAAP test, SIFT). Lập danh mục tài liệu tham khảo theo chuẩn APA.</p>
+            </div>
+
+            <div class="project-tags">
+              <span class="ptag">Google Scholar</span>
+              <span class="ptag">Tìm kiếm học thuật</span>
+              <span class="ptag">Đánh giá nguồn</span>
+            </div>
+
+            <a href="Bài 2_ Tìm kiếm và đánh giá thông tin học thuật.pdf"
+               target="_blank" class="project-btn" id="btn-project-2">
+              📄 Xem sản phẩm (PDF)
+            </a>
+          </div>
+        </article>
+
+        <!-- Bài 3 -->
+        <article class="project-card" id="project-3">
+          <div class="project-header" style="--color:#8b5cf6">
+            <div class="project-num">03</div>
+            <div class="project-icon">🤖</div>
+          </div>
+          <div class="project-body">
+            <h2>Tổng quan về trí tuệ nhân tạo</h2>
+            <div class="project-label">Bài tập 3</div>
+
+            <div class="project-section">
+              <h4>🎯 Mục tiêu</h4>
+              <p>Hiểu các khái niệm cơ bản về Trí tuệ nhân tạo (AI), học máy (Machine Learning) và học sâu (Deep Learning). Thực hành viết Prompt hiệu quả cho các tác vụ học tập và nghiên cứu với các mô hình AI.</p>
+            </div>
+
+            <div class="project-section">
+              <h4>📋 Tóm tắt thực hiện</h4>
+              <p>Nghiên cứu lịch sử và phân loại AI. Thực hành viết Prompt với ChatGPT, Gemini. Phân tích ưu nhược điểm của từng loại AI. Tổng hợp kết quả thành báo cáo toàn diện về ứng dụng AI trong học tập.</p>
+            </div>
+
+            <div class="project-tags">
+              <span class="ptag">AI</span>
+              <span class="ptag">Prompt Engineering</span>
+              <span class="ptag">ChatGPT</span>
+              <span class="ptag">Gemini</span>
+            </div>
+
+            <a href="Bài 3_ Viết Prompt hiệu quả cho các tác vụ học tập.pdf"
+               target="_blank" class="project-btn" id="btn-project-3">
+              📄 Xem sản phẩm (PDF)
+            </a>
+          </div>
+        </article>
+
+        <!-- Bài 4 -->
+        <article class="project-card" id="project-4">
+          <div class="project-header" style="--color:#10b981">
+            <div class="project-num">04</div>
+            <div class="project-icon">🤝</div>
+          </div>
+          <div class="project-body">
+            <h2>Giao tiếp và hợp tác trong môi trường số</h2>
+            <div class="project-label">Bài tập 4</div>
+
+            <div class="project-section">
+              <h4>🎯 Mục tiêu</h4>
+              <p>Nắm vững cách sử dụng các công cụ hợp tác trực tuyến hiệu quả trong môi trường học tập và làm việc nhóm. Phát triển kỹ năng giao tiếp chuyên nghiệp trong không gian số.</p>
+            </div>
+
+            <div class="project-section">
+              <h4>📋 Tóm tắt thực hiện</h4>
+              <p>Thực hành sử dụng Google Workspace (Docs, Slides, Meet), Microsoft Teams và Trello cho dự án nhóm. Lập kế hoạch làm việc nhóm, phân công nhiệm vụ và theo dõi tiến độ trực tuyến.</p>
+            </div>
+
+            <div class="project-tags">
+              <span class="ptag">Google Workspace</span>
+              <span class="ptag">Teams</span>
+              <span class="ptag">Làm việc nhóm</span>
+            </div>
+
+            <a href="Bài 4_ Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm.pdf"
+               target="_blank" class="project-btn" id="btn-project-4">
+              📄 Xem sản phẩm (PDF)
+            </a>
+          </div>
+        </article>
+
+        <!-- Bài 5 -->
+        <article class="project-card" id="project-5">
+          <div class="project-header" style="--color:#f59e0b">
+            <div class="project-num">05</div>
+            <div class="project-icon">✨</div>
+          </div>
+          <div class="project-body">
+            <h2>Sáng tạo nội dung số</h2>
+            <div class="project-label">Bài tập 5</div>
+
+            <div class="project-section">
+              <h4>🎯 Mục tiêu</h4>
+              <p>Khai thác sức mạnh của AI tạo sinh (Generative AI) để hỗ trợ sáng tạo nội dung số đa dạng. Hiểu cách ứng dụng AI một cách sáng tạo và có trách nhiệm trong tạo ra nội dung học thuật và sáng tạo.</p>
+            </div>
+
+            <div class="project-section">
+              <h4>📋 Tóm tắt thực hiện</h4>
+              <p>Thực hành tạo nội dung văn bản, hình ảnh và âm thanh bằng AI. Sử dụng các công cụ như DALL-E, Midjourney, Stable Diffusion. Phân tích tác động của AI đối với ngành công nghiệp sáng tạo.</p>
+            </div>
+
+            <div class="project-tags">
+              <span class="ptag">Generative AI</span>
+              <span class="ptag">Sáng tạo nội dung</span>
+              <span class="ptag">DALL-E</span>
+            </div>
+
+            <a href="Bài 5_ Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung.pdf"
+               target="_blank" class="project-btn" id="btn-project-5">
+              📄 Xem sản phẩm (PDF)
+            </a>
+          </div>
+        </article>
+
+        <!-- Bài 6 -->
+        <article class="project-card" id="project-6">
+          <div class="project-header" style="--color:#ef4444">
+            <div class="project-num">06</div>
+            <div class="project-icon">🛡️</div>
+          </div>
+          <div class="project-body">
+            <h2>An toàn và liêm chính học thuật trong môi trường số</h2>
+            <div class="project-label">Bài tập 6</div>
+
+            <div class="project-section">
+              <h4>🎯 Mục tiêu</h4>
+              <p>Nhận thức về tầm quan trọng của an toàn thông tin, bảo mật cá nhân và liêm chính học thuật trong thời đại số. Biết cách sử dụng AI có trách nhiệm và tránh các vấn đề đạo văn.</p>
+            </div>
+
+            <div class="project-section">
+              <h4>📋 Tóm tắt thực hiện</h4>
+              <p>Nghiên cứu về các quy tắc liêm chính học thuật, bảo mật thông tin cá nhân. Thực hành trích dẫn đúng cách và sử dụng phần mềm phát hiện đạo văn. Xây dựng nguyên tắc sử dụng AI có trách nhiệm.</p>
+            </div>
+
+            <div class="project-tags">
+              <span class="ptag">An toàn số</span>
+              <span class="ptag">Liêm chính học thuật</span>
+              <span class="ptag">Bảo mật</span>
+            </div>
+
+            <a href="Bài 6_ Sử dụng AI có trách nhiệm trong học tập và nghiên cứu.pdf"
+               target="_blank" class="project-btn" id="btn-project-6">
+              📄 Xem sản phẩm (PDF)
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       PAGE 3 – TỔNG KẾT
+  ═══════════════════════════════════════════ -->
+  <section id="summary" class="page">
+
+    <div class="page-hero summary-hero">
+      <div class="page-hero-content">
+        <h1>📊 Tổng kết hành trình</h1>
+        <p>Nhìn lại những gì đã học, đã làm và đã trưởng thành</p>
+      </div>
+    </div>
+
+    <!-- Experience -->
+    <div class="section-container">
+      <h2 class="section-title">💭 Trải nghiệm cá nhân</h2>
+      <div class="experience-layout">
+        <div class="experience-quote">
+          <blockquote>
+            "Hành trình xây dựng Portfolio này không chỉ là bài tập học thuật – đây là lần đầu tiên tôi thực sự <em>nhìn lại</em> và <em>tự hào</em> về những gì mình đã học được."
+          </blockquote>
+          <cite>— Mai Đức Cường</cite>
+        </div>
+        <div class="experience-cards">
+          <div class="exp-card">
+            <div class="exp-emoji">🌱</div>
+            <h3>Khởi đầu</h3>
+            <p>Ban đầu, tôi khá bỡ ngỡ với các công cụ số và khái niệm mới. Mỗi bài tập là một thách thức, đòi hỏi tôi phải tìm tòi và thực hành liên tục.</p>
+          </div>
+          <div class="exp-card">
+            <div class="exp-emoji">⚡</div>
+            <h3>Phát triển</h3>
+            <p>Qua từng bài tập, tôi dần thấy sự kết nối giữa các kiến thức. Từ phần cứng máy tính đến AI, mọi thứ tạo nên bức tranh toàn diện về thế giới số.</p>
+          </div>
+          <div class="exp-card">
+            <div class="exp-emoji">🌟</div>
+            <h3>Nhận thức</h3>
+            <p>Tôi hiểu ra rằng công nghệ không chỉ là công cụ – đó là ngôn ngữ của tương lai. Học kỹ năng số chính là đầu tư cho bản thân mình.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Knowledge -->
+    <div class="section-container alt-bg">
+      <h2 class="section-title">🧠 Kiến thức &amp; Kỹ năng đã học</h2>
+      <div class="skills-grid">
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-icon">🖥️</span>
+            <span class="skill-name">Phần cứng &amp; HĐH</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="--w:85%; --color:#6366f1"></div>
+          </div>
+          <span class="skill-pct">85%</span>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-icon">🔍</span>
+            <span class="skill-name">Tìm kiếm học thuật</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="--w:90%; --color:#06b6d4"></div>
+          </div>
+          <span class="skill-pct">90%</span>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-icon">🤖</span>
+            <span class="skill-name">Sử dụng AI &amp; Prompt</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="--w:80%; --color:#8b5cf6"></div>
+          </div>
+          <span class="skill-pct">80%</span>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-icon">🤝</span>
+            <span class="skill-name">Hợp tác số</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="--w:88%; --color:#10b981"></div>
+          </div>
+          <span class="skill-pct">88%</span>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-icon">✨</span>
+            <span class="skill-name">Sáng tạo nội dung</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="--w:75%; --color:#f59e0b"></div>
+          </div>
+          <span class="skill-pct">75%</span>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header">
+            <span class="skill-icon">🛡️</span>
+            <span class="skill-name">An toàn &amp; Liêm chính</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="--w:92%; --color:#ef4444"></div>
+          </div>
+          <span class="skill-pct">92%</span>
+        </div>
+      </div>
+
+      <div class="key-takeaways">
+        <h3>Những kiến thức quan trọng nhất</h3>
+        <div class="takeaway-list">
+          <div class="takeaway">
+            <span class="takeaway-icon">💡</span>
+            <p><strong>Tư duy phản biện số:</strong> Không phải mọi thông tin trực tuyến đều đáng tin. Luôn kiểm chứng nguồn gốc và đánh giá chất lượng thông tin trước khi sử dụng.</p>
+          </div>
+          <div class="takeaway">
+            <span class="takeaway-icon">🤖</span>
+            <p><strong>AI là công cụ, không phải thay thế:</strong> AI hỗ trợ và khuếch đại năng lực con người, nhưng tư duy sáng tạo và đạo đức vẫn là của con người.</p>
+          </div>
+          <div class="takeaway">
+            <span class="takeaway-icon">🔗</span>
+            <p><strong>Kết nối kiến thức:</strong> Các kỹ năng số không tồn tại riêng lẻ – chúng kết nối với nhau và cộng hưởng tạo ra giá trị lớn hơn.</p>
+          </div>
+          <div class="takeaway">
+            <span class="takeaway-icon">🎯</span>
+            <p><strong>Học thực chiến:</strong> Kiến thức lý thuyết chỉ thực sự có giá trị khi được áp dụng vào thực tiễn qua các dự án cụ thể.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Evaluation -->
+    <div class="section-container">
+      <h2 class="section-title">⭐ Đánh giá &amp; Nhìn lại</h2>
+      <div class="eval-layout">
+        <div class="eval-col">
+          <div class="eval-card highlight">
+            <h3>✅ Điểm tâm đắc nhất</h3>
+            <ul class="eval-list">
+              <li>
+                <span class="eval-mark">🏆</span>
+                <p><strong>Bài tập về AI và Prompt Engineering</strong> – Đây là bài tập mà tôi đam mê nhất. Khám phá cách "nói chuyện" với AI hiệu quả đã mở ra cả một thế giới mới cho tôi.</p>
+              </li>
+              <li>
+                <span class="eval-mark">💼</span>
+                <p><strong>Quy trình làm việc có hệ thống</strong> – Học cách lập kế hoạch, phân công và theo dõi tiến độ đã thay đổi cách tôi tiếp cận mọi dự án.</p>
+              </li>
+              <li>
+                <span class="eval-mark">🌐</span>
+                <p><strong>Nhận thức về an toàn số</strong> – Bài học về liêm chính học thuật và bảo mật thông tin sẽ theo tôi suốt cuộc đời.</p>
+              </li>
+              <li>
+                <span class="eval-mark">📈</span>
+                <p><strong>Xây dựng Portfolio</strong> – Lần đầu tiên tôi có một không gian số riêng để trình bày và chia sẻ thành quả học tập.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="eval-col">
+          <div class="eval-card challenge">
+            <h3>⚡ Thách thức đã gặp phải</h3>
+            <ul class="eval-list">
+              <li>
+                <span class="eval-mark">⏰</span>
+                <p><strong>Quản lý thời gian</strong> – Cân bằng giữa nhiều môn học và hoàn thành các bài tập chất lượng đòi hỏi kỷ luật cao.</p>
+              </li>
+              <li>
+                <span class="eval-mark">🔄</span>
+                <p><strong>Tiếp thu kiến thức mới nhanh</strong> – Công nghệ thay đổi nhanh, đôi lúc cảm thấy quá tải với lượng thông tin cần học.</p>
+              </li>
+              <li>
+                <span class="eval-mark">✍️</span>
+                <p><strong>Viết báo cáo học thuật</strong> – Yêu cầu trích dẫn đúng chuẩn và diễn đạt khoa học ban đầu là thách thức lớn.</p>
+              </li>
+              <li>
+                <span class="eval-mark">🤔</span>
+                <p><strong>Đánh giá thông tin</strong> – Phân biệt thông tin đáng tin cậy và không đáng tin trong biển dữ liệu số cần nhiều thực hành.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Final message -->
+    <div class="final-section">
+      <div class="final-content">
+        <div class="final-icon">🎓</div>
+        <h2>Cảm ơn đã ghé thăm Portfolio của tôi!</h2>
+        <p>Hành trình học tập vẫn đang tiếp tục. Mỗi ngày là một cơ hội mới để học hỏi, phát triển và đóng góp cho cộng đồng. Tôi tin rằng với nền tảng kỹ năng số vững chắc, tôi sẽ sẵn sàng cho những thách thức phía trước.</p>
+        <div class="final-stats">
+          <div class="stat">
+            <span class="stat-num">6</span>
+            <span class="stat-label">Bài tập hoàn thành</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">15+</span>
+            <span class="stat-label">Công cụ số đã dùng</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Nỗ lực &amp; Đam mê</span>
+          </div>
+        </div>
+        <a href="#intro" class="btn btn-primary" id="btn-back-top">↑ Về đầu trang</a>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <p>© 2025 <strong>Mai Đức Cường</strong> · Portfolio Kỹ năng số · Ngành Công nghệ thông tin</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
